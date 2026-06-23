@@ -1,0 +1,4 @@
+01:00:00:00:00|CAT|Hello World, this is test!
+02:00:00:00:00|DOG|test; nothing here
+03:00:00:00:00|ANT|world-class testing
+04:00:00:00:00|BEE|no match

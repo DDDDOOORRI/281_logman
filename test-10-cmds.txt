@@ -1,0 +1,9 @@
+# Tests that 'g' and 'r' are empty before a search, and then populated after.
+g
+r
+p
+k msg1
+g
+r
+p
+q

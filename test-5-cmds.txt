@@ -1,0 +1,4 @@
+# Tests 'k' intersection logic
+k apple cherry
+g
+q

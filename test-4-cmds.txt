@@ -1,0 +1,4 @@
+# Tests non-alphanumeric tokenizing and case-insensitivity
+k apple BANANA
+g
+q

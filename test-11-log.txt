@@ -1,0 +1,5 @@
+12:11:00:99:23| TCP|Window*received focus.
+12:11:00:99:23|z Cp| Trick or treat!
+12:11:01:00:24|ZCP | ...": 73"... (feedback stopped at column 23)
+12:11:01:00:23|TCP| ( Window.Received#focus
+00:00:00:00:01|CPP|first start

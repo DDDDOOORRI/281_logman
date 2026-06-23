@@ -1,0 +1,4 @@
+# Tests case-insensitivity for 'c'
+c CAT
+g
+q

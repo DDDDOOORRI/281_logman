@@ -1,0 +1,4 @@
+# Tests that 'k' finds both entries, and that the "apple apple" line was indexed correctly (only one entry per keyword)
+k apple
+g
+q

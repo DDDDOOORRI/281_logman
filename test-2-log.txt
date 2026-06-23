@@ -1,0 +1,5 @@
+05:00:00:00:00|TCP|connection established
+01:00:00:00:00|UDP|datagram sent
+03:00:00:00:00|TCP|packet lost
+02:00:00:00:00|UDP|connection closed
+04:00:00:00:00|TCP|retransmit

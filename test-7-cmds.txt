@@ -1,0 +1,4 @@
+# Tests that timestamp 't' search is inclusive on both ends.
+t 01:01:01:01:01|01:01:01:01:03
+g
+q

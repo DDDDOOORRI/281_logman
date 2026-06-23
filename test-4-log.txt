@@ -1,0 +1,4 @@
+01:01:01:01:01|C|apple-banana
+01:01:01:01:02|C|APPLE!banana
+01:01:01:01:03|C|apple
+01:01:01:01:04|C|banana
